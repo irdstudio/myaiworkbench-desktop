@@ -1,9 +1,9 @@
 {
-  "version": "v2026.12.22.10",
-  "zip_url_github": "https://github.com/irdstudio/myaiworkbench-desktop/releases/download/v2026.12.22.10/MyAIWorkbench-desktop-v2026.12.22.10-win-x64.zip",
-  "zip_url_gitee": "https://gitee.com/irdstudio/myaiworkbench-desktop/releases/download/v2026.12.22.10/MyAIWorkbench-desktop-v2026.12.22.10-win-x64.zip",
-  "sha256": "2363b12da7b2c43df889b4a0a8c57f9220fa7880518b4390b9a76b6c22d5d05c",
-  "size": 55716034,
-  "released_at": "2026-12-22T20:10:47",
-  "notes": "修客户冷装 /build 路径（workbench/web 优先，回落 web）+ 安装日志文案"
+  "version": "v2026.12.22.11",
+  "zip_url_github": "https://github.com/irdstudio/myaiworkbench-desktop/releases/download/v2026.12.22.11/MyAIWorkbench-desktop-v2026.12.22.11-win-x64.zip",
+  "zip_url_gitee": "https://gitee.com/irdstudio_admin/myaiworkbench-desktop/releases/download/v2026.12.22.11/MyAIWorkbench-desktop-v2026.12.22.11-win-x64.zip",
+  "sha256": "4e0212ac2c67e6f656b7a8593dce61ed39d0a84731f40ab4d052b95ecec30a51",
+  "size": 55715577,
+  "released_at": "2026-12-23T13:57:37",
+  "notes": "我的AI工作台桌面版 v2026.12.22.11 便携发布（self-contained win-x64）"
 }
